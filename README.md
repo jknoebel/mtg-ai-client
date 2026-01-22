@@ -1,12 +1,13 @@
-# magic-evaluator
+# mtg-ai-client
 
-Simple ReAct agent
+Simple ReAct agent that evaluates the power of Magic: The Gathering cards using the Gemini 1.5 Turbo model.
+
 Agent generated with [`googleCloudPlatform/agent-starter-pack`](https://github.com/GoogleCloudPlatform/agent-starter-pack) version `0.31.2`
 
 ## Project Structure
 
 ```
-magic-evaluator/
+mtg-ai-client/
 ├── app/         # Core agent code
 │   ├── agent.py               # Main agent logic
 │   ├── agent_engine_app.py    # Agent Engine application logic
@@ -16,8 +17,6 @@ magic-evaluator/
 ├── Makefile                   # Development commands
 └── pyproject.toml             # Project dependencies
 ```
-
-> 💡 **Tip:** Use [Gemini CLI](https://github.com/google-gemini/gemini-cli) for AI-assisted development - project context is pre-configured in `GEMINI.md`.
 
 ## Requirements
 
